@@ -1,7 +1,7 @@
 import { MenuItem, Restaurant } from 'efood-api'
 import axios from 'axios'
 
-const API_BASE_URL = 'https://fake-api-tau.vercel.app/api/efood'
+const API_BASE_URL = 'https://ebac-fake-api.vercel.app/api/efood'
 
 export const EfoodApi = {
   async getRestaurants(): Promise<Restaurant[]> {
